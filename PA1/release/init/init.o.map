@@ -1,0 +1,666 @@
+
+Discarded input sections
+
+ .group         0x00000000        0xc build/./kmain.o
+ .group         0x00000000        0xc build/./kmain.o
+ .group         0x00000000        0xc build/./kmain.o
+ .group         0x00000000        0xc build/./kmain.o
+ .group         0x00000000        0xc build/./kmain.o
+ .group         0x00000000        0xc build/./kmain.o
+ .debug_macro   0x00000000      0x850 build/./kmain.o
+ .debug_macro   0x00000000       0x16 build/./kmain.o
+ .debug_macro   0x00000000       0x88 build/./kmain.o
+ .debug_macro   0x00000000       0x22 build/./kmain.o
+ .debug_macro   0x00000000       0x16 build/./kmain.o
+ .debug_macro   0x00000000       0x22 build/./kmain.o
+ .group         0x00000000        0xc build/./tty.o
+ .group         0x00000000        0xc build/./tty.o
+ .group         0x00000000        0xc build/./tty.o
+ .group         0x00000000        0xc build/./tty.o
+ .group         0x00000000        0xc build/./tty.o
+ .group         0x00000000        0xc build/./tty.o
+ .group         0x00000000        0xc build/./tty.o
+ .debug_macro   0x00000000      0x850 build/./tty.o
+ .debug_macro   0x00000000       0x88 build/./tty.o
+ .debug_macro   0x00000000       0x16 build/./tty.o
+ .debug_macro   0x00000000       0x3a build/./tty.o
+ .debug_macro   0x00000000       0x16 build/./tty.o
+ .debug_macro   0x00000000       0x22 build/./tty.o
+ .debug_macro   0x00000000      0x160 build/./tty.o
+ .group         0x00000000        0xc build/./gdt.o
+ .group         0x00000000        0xc build/./gdt.o
+ .group         0x00000000        0xc build/./gdt.o
+ .debug_macro   0x00000000      0x850 build/./gdt.o
+ .debug_macro   0x00000000       0x88 build/./gdt.o
+ .debug_macro   0x00000000       0x16 build/./gdt.o
+ .group         0x00000000        0xc build/./syscall.o
+ .group         0x00000000        0xc build/./syscall.o
+ .group         0x00000000        0xc build/./syscall.o
+ .group         0x00000000        0xc build/./syscall.o
+ .group         0x00000000        0xc build/./syscall.o
+ .group         0x00000000        0xc build/./syscall.o
+ .group         0x00000000        0xc build/./syscall.o
+ .debug_macro   0x00000000      0x850 build/./syscall.o
+ .debug_macro   0x00000000       0x88 build/./syscall.o
+ .debug_macro   0x00000000       0x16 build/./syscall.o
+ .debug_macro   0x00000000       0x22 build/./syscall.o
+ .debug_macro   0x00000000       0x52 build/./syscall.o
+ .debug_macro   0x00000000       0x16 build/./syscall.o
+ .debug_macro   0x00000000       0x3a build/./syscall.o
+ .group         0x00000000        0xc build/./interrupts.o
+ .group         0x00000000        0xc build/./interrupts.o
+ .group         0x00000000        0xc build/./interrupts.o
+ .group         0x00000000        0xc build/./interrupts.o
+ .group         0x00000000        0xc build/./interrupts.o
+ .group         0x00000000        0xc build/./interrupts.o
+ .debug_macro   0x00000000      0x850 build/./interrupts.o
+ .debug_macro   0x00000000       0x16 build/./interrupts.o
+ .debug_macro   0x00000000       0x88 build/./interrupts.o
+ .debug_macro   0x00000000       0x16 build/./interrupts.o
+ .debug_macro   0x00000000       0x52 build/./interrupts.o
+ .debug_macro   0x00000000       0xa6 build/./interrupts.o
+ .group         0x00000000        0xc build/./idt.o
+ .group         0x00000000        0xc build/./idt.o
+ .group         0x00000000        0xc build/./idt.o
+ .group         0x00000000        0xc build/./idt.o
+ .group         0x00000000        0xc build/./idt.o
+ .debug_macro   0x00000000      0x850 build/./idt.o
+ .debug_macro   0x00000000       0x88 build/./idt.o
+ .debug_macro   0x00000000       0x16 build/./idt.o
+ .debug_macro   0x00000000       0x46 build/./idt.o
+ .debug_macro   0x00000000       0x16 build/./idt.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD build/./shell.o
+LOAD build/./kmain.o
+LOAD build/./tty.o
+LOAD build/./gdt.o
+LOAD build/./syscall.o
+LOAD build/./interrupts.o
+LOAD build/./idt.o
+LOAD build/./load_descriptors.o
+LOAD build/./isr.o
+
+.interp
+ *(.interp)
+
+.note.gnu.build-id
+ *(.note.gnu.build-id)
+
+.hash
+ *(.hash)
+
+.gnu.hash
+ *(.gnu.hash)
+
+.dynsym
+ *(.dynsym)
+
+.dynstr
+ *(.dynstr)
+
+.gnu.version
+ *(.gnu.version)
+
+.gnu.version_d
+ *(.gnu.version_d)
+
+.gnu.version_r
+ *(.gnu.version_r)
+
+.rel.init
+ *(.rel.init)
+
+.rel.text
+ *(.rel.text)
+
+.rel.fini
+ *(.rel.fini)
+
+.rel.rodata
+ *(.rel.rodata)
+
+.rel.data.rel.ro
+ *(.rel.data.rel.ro)
+
+.rel.data
+ *(.rel.data)
+
+.rel.tdata
+ *(.rel.tdata)
+
+.rel.tbss
+ *(.rel.tbss)
+
+.rel.ctors
+ *(.rel.ctors)
+
+.rel.dtors
+ *(.rel.dtors)
+
+.rel.got
+ *(.rel.got)
+
+.rel.bss
+ *(.rel.bss)
+
+.rel.ifunc
+ *(.rel.ifunc)
+
+.rel.plt
+ *(.rel.plt)
+
+.relr.dyn
+ *(.relr.dyn)
+
+.init
+ *(SORT_NONE(.init))
+
+.plt
+ *(.plt)
+
+.plt.got
+ *(.plt.got)
+
+.plt.sec
+ *(.plt.sec)
+
+.text           0x00000000     0x1a1d
+ *(.text .stub)
+ .text          0x00000000      0x6ae build/./shell.o
+                0x00000000                shell
+                0x0000008a                run_cmd
+ .text          0x000006ae       0x5f build/./kmain.o
+                0x000006ae                kmain
+ .text          0x0000070d      0x6d3 build/./tty.o
+                0x0000070d                tty_init
+                0x00000720                terminal_stdout_init
+                0x0000075a                terminal_stdin_init
+                0x0000076d                terminal_clear_scr
+                0x00000805                terminal_move_cursor
+                0x00000861                terminal_get_cursor_x
+                0x0000086d                terminal_get_cursor_y
+                0x00000879                terminal_setcolor
+                0x00000891                terminal_settext_color
+                0x000008bf                terminal_setbg_color
+                0x000008ed                terminal_reset_color
+                0x0000090a                terminal_get_colour
+                0x00000916                terminal_reset_state
+                0x000009cf                terminal_putc
+                0x00000bb4                terminal_write
+                0x00000bed                terminal_writestring
+                0x00000c29                terminal_getc
+                0x00000c59                terminal_read
+ .text          0x00000de0      0x121 build/./gdt.o
+                0x00000de0                create_gdt_entry
+                0x00000e5d                gdt_init_flat_protected
+                0x00000ef7                get_gdt_ptr
+ .text          0x00000f01      0x1ed build/./syscall.o
+                0x00000f01                syscall_init
+                0x00000f54                syscall_handler
+                0x0000106c                read
+                0x000010bf                write
+ .text          0x000010ee      0x1d9 build/./interrupts.o
+                0x000010ee                setup_x86_interrupts
+                0x00001123                register_interrupt_handler
+                0x00001186                unregister_interrupt_handler
+                0x000011ea                get_interrupt_handler
+                0x00001232                interrupt_dispatch
+ .text          0x000012c7      0x59a build/./idt.o
+                0x000012c7                create_idt_entry
+                0x0000131b                idt_init
+ .text          0x00001861       0x25 build/./load_descriptors.o
+                0x00001861                load_gdt
+                0x0000187e                load_idt
+ .text          0x00001886      0x197 build/./isr.o
+                0x00001886                isr0
+                0x0000188f                isr1
+                0x00001898                isr2
+                0x000018a1                isr3
+                0x000018aa                isr4
+                0x000018b3                isr5
+                0x000018bc                isr6
+                0x000018c5                isr7
+                0x000018ce                isr8
+                0x000018d5                isr9
+                0x000018de                isr10
+                0x000018e5                isr11
+                0x000018ec                isr12
+                0x000018f3                isr13
+                0x000018fa                isr14
+                0x00001901                isr15
+                0x0000190a                isr16
+                0x00001913                isr17
+                0x0000191a                isr18
+                0x00001923                isr19
+                0x0000192c                isr20
+                0x00001935                isr21
+                0x0000193e                isr22
+                0x00001947                isr23
+                0x00001950                isr24
+                0x00001959                isr25
+                0x00001962                isr26
+                0x0000196b                isr27
+                0x00001974                isr28
+                0x0000197a                isr29
+                0x00001980                isr30
+                0x00001986                isr31
+                0x0000198c                isr32
+                0x00001992                isr33
+                0x00001998                isr34
+                0x0000199e                isr35
+                0x000019a4                isr36
+                0x000019aa                isr37
+                0x000019b0                isr38
+                0x000019b6                isr39
+                0x000019bc                isr40
+                0x000019c2                isr41
+                0x000019c8                isr42
+                0x000019ce                isr43
+                0x000019d4                isr44
+                0x000019da                isr45
+                0x000019e0                isr46
+                0x000019e6                isr47
+                0x000019ec                isr128
+ *(.gnu.warning)
+
+.fini
+ *(SORT_NONE(.fini))
+
+.rodata         0x00000000      0x500
+ *(.rodata)
+ .rodata        0x00000000      0x500 build/./shell.o
+
+.rodata1
+ *(.rodata1)
+
+.eh_frame_hdr
+ *(.eh_frame_hdr)
+
+.eh_frame       0x00000000      0x704
+ *(.eh_frame)
+ .eh_frame      0x00000000      0x1a4 build/./shell.o
+ .eh_frame      0x000001a4       0x78 build/./kmain.o
+ .eh_frame      0x0000021c      0x288 build/./tty.o
+ .eh_frame      0x000004a4       0x78 build/./gdt.o
+ .eh_frame      0x0000051c       0xd8 build/./syscall.o
+ .eh_frame      0x000005f4       0xb8 build/./interrupts.o
+ .eh_frame      0x000006ac       0x58 build/./idt.o
+
+.sframe
+ *(.sframe)
+
+.gcc_except_table
+ *(.gcc_except_table)
+
+.gnu_extab
+ *(.gnu_extab*)
+
+.exception_ranges
+ *(.exception_ranges)
+
+.eh_frame
+ *(.eh_frame)
+
+.sframe
+ *(.sframe)
+
+.gnu_extab
+ *(.gnu_extab)
+
+.gcc_except_table
+ *(.gcc_except_table)
+
+.exception_ranges
+ *(.exception_ranges)
+
+.tdata
+ *(.tdata)
+
+.tbss
+ *(.tbss)
+
+.jcr
+ *(.jcr)
+
+.dynamic
+ *(.dynamic)
+
+.got
+ *(.got)
+
+.got.plt
+ *(.got.plt)
+
+.data           0x00000000       0x80
+ *(.data)
+ .data          0x00000000       0x80 build/./shell.o
+ .data          0x00000080        0x0 build/./kmain.o
+ .data          0x00000080        0x0 build/./tty.o
+ .data          0x00000080        0x0 build/./gdt.o
+ .data          0x00000080        0x0 build/./syscall.o
+ .data          0x00000080        0x0 build/./interrupts.o
+ .data          0x00000080        0x0 build/./idt.o
+ .data          0x00000080        0x0 build/./load_descriptors.o
+ .data          0x00000080        0x0 build/./isr.o
+
+.data1
+ *(.data1)
+
+.bss            0x00000000     0x29a6
+ *(.bss)
+ .bss           0x00000000        0x0 build/./shell.o
+ .bss           0x00000000        0x0 build/./kmain.o
+ .bss           0x00000000        0x8 build/./tty.o
+ *fill*         0x00000008       0x18 
+ .bss           0x00000020       0x36 build/./gdt.o
+ *fill*         0x00000056        0xa 
+ .bss           0x00000060       0x40 build/./syscall.o
+ .bss           0x000000a0     0x2100 build/./interrupts.o
+ .bss           0x000021a0      0x806 build/./idt.o
+ .bss           0x000029a6        0x0 build/./load_descriptors.o
+ .bss           0x000029a6        0x0 build/./isr.o
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x00000000      0x134
+ *(.comment)
+ .comment       0x00000000       0x2c build/./shell.o
+ .comment       0x0000002c       0x2c build/./kmain.o
+ .comment       0x00000058       0x2c build/./tty.o
+ .comment       0x00000084       0x2c build/./gdt.o
+ .comment       0x000000b0       0x2c build/./syscall.o
+ .comment       0x000000dc       0x2c build/./interrupts.o
+ .comment       0x00000108       0x2c build/./idt.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./shell.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./shell.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./shell.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./shell.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./shell.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./shell.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./shell.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./shell.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./shell.o
+
+.note.GNU-stack
+                0x00000000        0x0
+ .note.GNU-stack
+                0x00000000        0x0 build/./shell.o
+ .note.GNU-stack
+                0x00000000        0x0 build/./kmain.o
+ .note.GNU-stack
+                0x00000000        0x0 build/./tty.o
+ .note.GNU-stack
+                0x00000000        0x0 build/./gdt.o
+ .note.GNU-stack
+                0x00000000        0x0 build/./syscall.o
+ .note.GNU-stack
+                0x00000000        0x0 build/./interrupts.o
+ .note.GNU-stack
+                0x00000000        0x0 build/./idt.o
+ .note.GNU-stack
+                0x00000000        0x0 build/./isr.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./kmain.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./kmain.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./kmain.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./kmain.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./kmain.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./gdt.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./syscall.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./interrupts.o
+
+.gnu.build.attributes
+ *(.gnu.build.attributes)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x00000000      0x120
+ *(.debug_aranges)
+ .debug_aranges
+                0x00000000       0x20 build/./shell.o
+ .debug_aranges
+                0x00000020       0x20 build/./kmain.o
+ .debug_aranges
+                0x00000040       0x20 build/./tty.o
+ .debug_aranges
+                0x00000060       0x20 build/./gdt.o
+ .debug_aranges
+                0x00000080       0x20 build/./syscall.o
+ .debug_aranges
+                0x000000a0       0x20 build/./interrupts.o
+ .debug_aranges
+                0x000000c0       0x20 build/./idt.o
+ .debug_aranges
+                0x000000e0       0x20 build/./load_descriptors.o
+ .debug_aranges
+                0x00000100       0x20 build/./isr.o
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x00000000     0x1e42
+ *(.debug_info)
+ .debug_info    0x00000000      0x5ff build/./shell.o
+ .debug_info    0x000005ff      0x127 build/./kmain.o
+ .debug_info    0x00000726      0x99b build/./tty.o
+ .debug_info    0x000010c1      0x1e4 build/./gdt.o
+ .debug_info    0x000012a5      0x3e4 build/./syscall.o
+ .debug_info    0x00001689      0x3e2 build/./interrupts.o
+ .debug_info    0x00001a6b      0x38b build/./idt.o
+ .debug_info    0x00001df6       0x26 build/./load_descriptors.o
+ .debug_info    0x00001e1c       0x26 build/./isr.o
+
+.debug_abbrev   0x00000000      0xa81
+ *(.debug_abbrev)
+ .debug_abbrev  0x00000000      0x20a build/./shell.o
+ .debug_abbrev  0x0000020a       0xf8 build/./kmain.o
+ .debug_abbrev  0x00000302      0x237 build/./tty.o
+ .debug_abbrev  0x00000539       0xfa build/./gdt.o
+ .debug_abbrev  0x00000633      0x15c build/./syscall.o
+ .debug_abbrev  0x0000078f      0x19b build/./interrupts.o
+ .debug_abbrev  0x0000092a      0x12f build/./idt.o
+ .debug_abbrev  0x00000a59       0x14 build/./load_descriptors.o
+ .debug_abbrev  0x00000a6d       0x14 build/./isr.o
+
+.debug_line     0x00000000     0x166e
+ *(.debug_line)
+ .debug_line    0x00000000      0x4c2 build/./shell.o
+ .debug_line    0x000004c2      0x242 build/./kmain.o
+ .debug_line    0x00000704      0x551 build/./tty.o
+ .debug_line    0x00000c55      0x173 build/./gdt.o
+ .debug_line    0x00000dc8      0x30b build/./syscall.o
+ .debug_line    0x000010d3      0x2a6 build/./interrupts.o
+ .debug_line    0x00001379      0x1d7 build/./idt.o
+ .debug_line    0x00001550       0x4b build/./load_descriptors.o
+ .debug_line    0x0000159b       0xd3 build/./isr.o
+
+.debug_frame
+ *(.debug_frame)
+
+.debug_str      0x00000000    0x17301
+ *(.debug_str)
+ .debug_str     0x00000000     0x37eb build/./shell.o
+ .debug_str     0x000037eb     0x37bb build/./kmain.o
+ .debug_str     0x00006fa6     0x3c62 build/./tty.o
+ .debug_str     0x0000ac08     0x3152 build/./gdt.o
+ .debug_str     0x0000dd5a     0x3351 build/./syscall.o
+ .debug_str     0x000110ab     0x32aa build/./interrupts.o
+ .debug_str     0x00014355     0x2f0b build/./idt.o
+ .debug_str     0x00017260       0x57 build/./load_descriptors.o
+ .debug_str     0x000172b7       0x4a build/./isr.o
+
+.debug_loc
+ *(.debug_loc)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges
+ *(.debug_ranges)
+
+.debug_addr
+ *(.debug_addr)
+
+.debug_line_str
+ *(.debug_line_str)
+
+.debug_loclists
+ *(.debug_loclists)
+
+.debug_macro    0x00000000      0x36f
+ *(.debug_macro)
+ .debug_macro   0x00000000       0x93 build/./shell.o
+ .debug_macro   0x00000093       0x9f build/./kmain.o
+ .debug_macro   0x00000132       0x6d build/./tty.o
+ .debug_macro   0x0000019f       0x9c build/./gdt.o
+ .debug_macro   0x0000023b       0x8c build/./syscall.o
+ .debug_macro   0x000002c7       0x5d build/./interrupts.o
+ .debug_macro   0x00000324       0x4b build/./idt.o
+
+.debug_names
+ *(.debug_names)
+
+.debug_rnglists
+ *(.debug_rnglists)
+
+.debug_str_offsets
+ *(.debug_str_offsets)
+
+.debug_sup
+ *(.debug_sup)
+
+.gnu.attributes
+ *(.gnu.attributes)
+OUTPUT(init.o elf32-i386)
+
+.debug_macro    0x00000000      0x850
+ .debug_macro   0x00000000      0x850 build/./shell.o
+
+.debug_macro    0x00000000       0x16
+ .debug_macro   0x00000000       0x16 build/./shell.o
+
+.debug_macro    0x00000000       0x88
+ .debug_macro   0x00000000       0x88 build/./shell.o
+
+.debug_macro    0x00000000       0x16
+ .debug_macro   0x00000000       0x16 build/./shell.o
+
+.debug_macro    0x00000000       0x3a
+ .debug_macro   0x00000000       0x3a build/./shell.o
+
+.debug_macro    0x00000000       0x22
+ .debug_macro   0x00000000       0x22 build/./shell.o
+
+.debug_macro    0x00000000       0x10
+ .debug_macro   0x00000000       0x10 build/./shell.o
+
+.debug_macro    0x00000000      0x166
+ .debug_macro   0x00000000      0x166 build/./shell.o
+
+.debug_macro    0x00000000       0x22
+ .debug_macro   0x00000000       0x22 build/./shell.o
+
+.debug_macro    0x00000000       0x88
+ .debug_macro   0x00000000       0x88 build/./kmain.o
+
+.debug_macro    0x00000000       0x52
+ .debug_macro   0x00000000       0x52 build/./kmain.o
+
+.debug_macro    0x00000000      0x160
+ .debug_macro   0x00000000      0x160 build/./kmain.o
+
+.debug_macro    0x00000000       0x40
+ .debug_macro   0x00000000       0x40 build/./kmain.o
+
+.debug_macro    0x00000000       0x16
+ .debug_macro   0x00000000       0x16 build/./kmain.o
+
+.debug_macro    0x00000000       0x82
+ .debug_macro   0x00000000       0x82 build/./gdt.o
+
+.debug_macro    0x00000000       0xa6
+ .debug_macro   0x00000000       0xa6 build/./syscall.o
+
+.debug_macro    0x00000000       0x46
+ .debug_macro   0x00000000       0x46 build/./interrupts.o

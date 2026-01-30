@@ -1,0 +1,461 @@
+
+Discarded input sections
+
+ .group         0x00000000        0xc build/./pic.o
+ .group         0x00000000        0xc build/./pic.o
+ .group         0x00000000        0xc build/./pic.o
+ .debug_macro   0x00000000      0x850 build/./pic.o
+ .debug_macro   0x00000000       0x88 build/./pic.o
+ .debug_macro   0x00000000       0x16 build/./pic.o
+ .group         0x00000000        0xc build/./keyboard.o
+ .group         0x00000000        0xc build/./keyboard.o
+ .group         0x00000000        0xc build/./keyboard.o
+ .group         0x00000000        0xc build/./keyboard.o
+ .debug_macro   0x00000000      0x850 build/./keyboard.o
+ .debug_macro   0x00000000       0x88 build/./keyboard.o
+ .debug_macro   0x00000000       0x16 build/./keyboard.o
+ .debug_macro   0x00000000       0x3b build/./keyboard.o
+ .group         0x00000000        0xc build/./serial.o
+ .group         0x00000000        0xc build/./serial.o
+ .group         0x00000000        0xc build/./serial.o
+ .group         0x00000000        0xc build/./serial.o
+ .group         0x00000000        0xc build/./serial.o
+ .group         0x00000000        0xc build/./serial.o
+ .debug_macro   0x00000000      0x850 build/./serial.o
+ .debug_macro   0x00000000       0x88 build/./serial.o
+ .debug_macro   0x00000000       0x22 build/./serial.o
+ .debug_macro   0x00000000       0x16 build/./serial.o
+ .debug_macro   0x00000000       0x52 build/./serial.o
+ .debug_macro   0x00000000       0x3b build/./serial.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD build/./vga.o
+LOAD build/./pic.o
+LOAD build/./keyboard.o
+LOAD build/./serial.o
+
+.interp
+ *(.interp)
+
+.note.gnu.build-id
+ *(.note.gnu.build-id)
+
+.hash
+ *(.hash)
+
+.gnu.hash
+ *(.gnu.hash)
+
+.dynsym
+ *(.dynsym)
+
+.dynstr
+ *(.dynstr)
+
+.gnu.version
+ *(.gnu.version)
+
+.gnu.version_d
+ *(.gnu.version_d)
+
+.gnu.version_r
+ *(.gnu.version_r)
+
+.rel.init
+ *(.rel.init)
+
+.rel.text
+ *(.rel.text)
+
+.rel.fini
+ *(.rel.fini)
+
+.rel.rodata
+ *(.rel.rodata)
+
+.rel.data.rel.ro
+ *(.rel.data.rel.ro)
+
+.rel.data
+ *(.rel.data)
+
+.rel.tdata
+ *(.rel.tdata)
+
+.rel.tbss
+ *(.rel.tbss)
+
+.rel.ctors
+ *(.rel.ctors)
+
+.rel.dtors
+ *(.rel.dtors)
+
+.rel.got
+ *(.rel.got)
+
+.rel.bss
+ *(.rel.bss)
+
+.rel.ifunc
+ *(.rel.ifunc)
+
+.rel.plt
+ *(.rel.plt)
+
+.relr.dyn
+ *(.relr.dyn)
+
+.init
+ *(SORT_NONE(.init))
+
+.plt
+ *(.plt)
+
+.plt.got
+ *(.plt.got)
+
+.plt.sec
+ *(.plt.sec)
+
+.text           0x00000000      0xcdf
+ *(.text .stub)
+ .text          0x00000000      0x181 build/./vga.o
+                0x0000001f                vga_entry_color
+                0x00000040                vga_entry
+                0x0000006f                vga_get_screen_buffer
+                0x00000079                vga_putentry_at
+                0x000000dc                vga_move_cursor_to
+ .text          0x00000181       0xf1 build/./pic.o
+                0x000001a0                pic_init
+                0x00000242                pic_send_eoi
+ .text          0x00000272      0x807 build/./keyboard.o
+                0x00000438                kbd_keycode_to_ascii
+                0x00000764                kbd_init
+                0x000007e9                kbd_interrupt_handler
+                0x000009d4                kbd_getlastkey_buf
+                0x000009e7                kbd_reset_buffer
+                0x00000a31                kbd_get_numlock
+                0x00000a3d                kbd_get_capslock
+                0x00000a49                kbd_get_scrolllock
+                0x00000a55                kbd_get_shift
+                0x00000a61                kbd_get_ctrl
+                0x00000a6d                kbd_get_alt
+ .text          0x00000a79      0x266 build/./serial.o
+                0x00000ab5                serial_init
+                0x00000b18                serial_putc
+                0x00000b54                serial_puts
+                0x00000b7f                serial_getc
+ *(.gnu.warning)
+
+.fini
+ *(SORT_NONE(.fini))
+
+.rodata         0x00000000      0x450
+ *(.rodata)
+ .rodata        0x00000000      0x450 build/./keyboard.o
+
+.rodata1
+ *(.rodata1)
+
+.eh_frame_hdr
+ *(.eh_frame_hdr)
+
+.eh_frame       0x00000000      0x564
+ *(.eh_frame)
+ .eh_frame      0x00000000       0xd8 build/./vga.o
+ .eh_frame      0x000000d8       0x78 build/./pic.o
+ .eh_frame      0x00000150      0x23c build/./keyboard.o
+ .eh_frame      0x0000038c      0x1d8 build/./serial.o
+
+.sframe
+ *(.sframe)
+
+.gcc_except_table
+ *(.gcc_except_table)
+
+.gnu_extab
+ *(.gnu_extab*)
+
+.exception_ranges
+ *(.exception_ranges)
+
+.eh_frame
+ *(.eh_frame)
+
+.sframe
+ *(.sframe)
+
+.gnu_extab
+ *(.gnu_extab)
+
+.gcc_except_table
+ *(.gcc_except_table)
+
+.exception_ranges
+ *(.exception_ranges)
+
+.tdata
+ *(.tdata)
+
+.tbss
+ *(.tbss)
+
+.jcr
+ *(.jcr)
+
+.dynamic
+ *(.dynamic)
+
+.got
+ *(.got)
+
+.got.plt
+ *(.got.plt)
+
+.data           0x00000000        0x0
+ *(.data)
+ .data          0x00000000        0x0 build/./vga.o
+ .data          0x00000000        0x0 build/./pic.o
+ .data          0x00000000        0x0 build/./keyboard.o
+ .data          0x00000000        0x0 build/./serial.o
+
+.data1
+ *(.data1)
+
+.bss            0x00000000      0x10f
+ *(.bss)
+ .bss           0x00000000        0x0 build/./vga.o
+ .bss           0x00000000        0x0 build/./pic.o
+ .bss           0x00000000      0x10e build/./keyboard.o
+ .bss           0x0000010e        0x1 build/./serial.o
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x00000000       0xb0
+ *(.comment)
+ .comment       0x00000000       0x2c build/./vga.o
+ .comment       0x0000002c       0x2c build/./pic.o
+ .comment       0x00000058       0x2c build/./keyboard.o
+ .comment       0x00000084       0x2c build/./serial.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./vga.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./vga.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./vga.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./vga.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./vga.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./vga.o
+
+.note.GNU-stack
+                0x00000000        0x0
+ .note.GNU-stack
+                0x00000000        0x0 build/./vga.o
+ .note.GNU-stack
+                0x00000000        0x0 build/./pic.o
+ .note.GNU-stack
+                0x00000000        0x0 build/./keyboard.o
+ .note.GNU-stack
+                0x00000000        0x0 build/./serial.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./pic.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./pic.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./keyboard.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./keyboard.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./keyboard.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./serial.o
+
+.gnu.build.attributes
+ *(.gnu.build.attributes)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x00000000       0x80
+ *(.debug_aranges)
+ .debug_aranges
+                0x00000000       0x20 build/./vga.o
+ .debug_aranges
+                0x00000020       0x20 build/./pic.o
+ .debug_aranges
+                0x00000040       0x20 build/./keyboard.o
+ .debug_aranges
+                0x00000060       0x20 build/./serial.o
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x00000000     0x1089
+ *(.debug_info)
+ .debug_info    0x00000000      0x2db build/./vga.o
+ .debug_info    0x000002db      0x106 build/./pic.o
+ .debug_info    0x000003e1      0x8ea build/./keyboard.o
+ .debug_info    0x00000ccb      0x3be build/./serial.o
+
+.debug_abbrev   0x00000000      0x5bc
+ *(.debug_abbrev)
+ .debug_abbrev  0x00000000      0x104 build/./vga.o
+ .debug_abbrev  0x00000104       0x81 build/./pic.o
+ .debug_abbrev  0x00000185      0x2bc build/./keyboard.o
+ .debug_abbrev  0x00000441      0x17b build/./serial.o
+
+.debug_line     0x00000000      0xa1d
+ *(.debug_line)
+ .debug_line    0x00000000      0x202 build/./vga.o
+ .debug_line    0x00000202      0x14b build/./pic.o
+ .debug_line    0x0000034d      0x4b4 build/./keyboard.o
+ .debug_line    0x00000801      0x21c build/./serial.o
+
+.debug_frame
+ *(.debug_frame)
+
+.debug_str      0x00000000     0xd594
+ *(.debug_str)
+ .debug_str     0x00000000     0x30ee build/./vga.o
+ .debug_str     0x000030ee     0x30b1 build/./pic.o
+ .debug_str     0x0000619f     0x3c34 build/./keyboard.o
+ .debug_str     0x00009dd3     0x37c1 build/./serial.o
+
+.debug_loc
+ *(.debug_loc)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges
+ *(.debug_ranges)
+
+.debug_addr
+ *(.debug_addr)
+
+.debug_line_str
+ *(.debug_line_str)
+
+.debug_loclists
+ *(.debug_loclists)
+
+.debug_macro    0x00000000      0x129
+ *(.debug_macro)
+ .debug_macro   0x00000000       0x4e build/./vga.o
+ .debug_macro   0x0000004e       0x3b build/./pic.o
+ .debug_macro   0x00000089       0x53 build/./keyboard.o
+ .debug_macro   0x000000dc       0x4d build/./serial.o
+
+.debug_names
+ *(.debug_names)
+
+.debug_rnglists
+ *(.debug_rnglists)
+
+.debug_str_offsets
+ *(.debug_str_offsets)
+
+.debug_sup
+ *(.debug_sup)
+
+.gnu.attributes
+ *(.gnu.attributes)
+OUTPUT(driver.o elf32-i386)
+
+.debug_macro    0x00000000      0x850
+ .debug_macro   0x00000000      0x850 build/./vga.o
+
+.debug_macro    0x00000000       0x88
+ .debug_macro   0x00000000       0x88 build/./vga.o
+
+.debug_macro    0x00000000       0x16
+ .debug_macro   0x00000000       0x16 build/./vga.o
+
+.debug_macro    0x00000000       0x3a
+ .debug_macro   0x00000000       0x3a build/./vga.o
+
+.debug_macro    0x00000000       0x16
+ .debug_macro   0x00000000       0x16 build/./vga.o
+
+.debug_macro    0x00000000       0x3b
+ .debug_macro   0x00000000       0x3b build/./vga.o
+
+.debug_macro    0x00000000       0x35
+ .debug_macro   0x00000000       0x35 build/./pic.o
+
+.debug_macro    0x00000000       0xa6
+ .debug_macro   0x00000000       0xa6 build/./pic.o
+
+.debug_macro    0x00000000       0x22
+ .debug_macro   0x00000000       0x22 build/./keyboard.o
+
+.debug_macro    0x00000000      0x166
+ .debug_macro   0x00000000      0x166 build/./keyboard.o
+
+.debug_macro    0x00000000       0x52
+ .debug_macro   0x00000000       0x52 build/./keyboard.o
+
+.debug_macro    0x00000000      0x1e3
+ .debug_macro   0x00000000      0x1e3 build/./serial.o

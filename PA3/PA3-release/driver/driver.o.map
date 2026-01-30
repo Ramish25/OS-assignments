@@ -1,0 +1,610 @@
+
+Discarded input sections
+
+ .group         0x00000000        0xc build/./pic.o
+ .group         0x00000000        0xc build/./pic.o
+ .group         0x00000000        0xc build/./pic.o
+ .group         0x00000000        0xc build/./pic.o
+ .group         0x00000000        0xc build/./pic.o
+ .group         0x00000000        0xc build/./pic.o
+ .debug_macro   0x00000000      0x850 build/./pic.o
+ .debug_macro   0x00000000       0x16 build/./pic.o
+ .debug_macro   0x00000000       0x82 build/./pic.o
+ .debug_macro   0x00000000       0x16 build/./pic.o
+ .debug_macro   0x00000000       0x4a build/./pic.o
+ .debug_macro   0x00000000       0xa6 build/./pic.o
+ .group         0x00000000        0xc build/./fdc.o
+ .group         0x00000000        0xc build/./fdc.o
+ .group         0x00000000        0xc build/./fdc.o
+ .group         0x00000000        0xc build/./fdc.o
+ .group         0x00000000        0xc build/./fdc.o
+ .group         0x00000000        0xc build/./fdc.o
+ .group         0x00000000        0xc build/./fdc.o
+ .group         0x00000000        0xc build/./fdc.o
+ .group         0x00000000        0xc build/./fdc.o
+ .group         0x00000000        0xc build/./fdc.o
+ .debug_macro   0x00000000      0x850 build/./fdc.o
+ .debug_macro   0x00000000       0x16 build/./fdc.o
+ .debug_macro   0x00000000       0x82 build/./fdc.o
+ .debug_macro   0x00000000       0x16 build/./fdc.o
+ .debug_macro   0x00000000       0x22 build/./fdc.o
+ .debug_macro   0x00000000       0x94 build/./fdc.o
+ .debug_macro   0x00000000       0x52 build/./fdc.o
+ .debug_macro   0x00000000       0x22 build/./fdc.o
+ .debug_macro   0x00000000       0x3a build/./fdc.o
+ .debug_macro   0x00000000       0x64 build/./fdc.o
+ .group         0x00000000        0xc build/./block.o
+ .group         0x00000000        0xc build/./block.o
+ .group         0x00000000        0xc build/./block.o
+ .group         0x00000000        0xc build/./block.o
+ .group         0x00000000        0xc build/./block.o
+ .group         0x00000000        0xc build/./block.o
+ .group         0x00000000        0xc build/./block.o
+ .debug_macro   0x00000000      0x850 build/./block.o
+ .debug_macro   0x00000000       0x16 build/./block.o
+ .debug_macro   0x00000000       0x82 build/./block.o
+ .debug_macro   0x00000000       0x16 build/./block.o
+ .debug_macro   0x00000000       0x22 build/./block.o
+ .debug_macro   0x00000000       0x22 build/./block.o
+ .debug_macro   0x00000000       0x64 build/./block.o
+ .group         0x00000000        0xc build/./dma.o
+ .group         0x00000000        0xc build/./dma.o
+ .group         0x00000000        0xc build/./dma.o
+ .group         0x00000000        0xc build/./dma.o
+ .group         0x00000000        0xc build/./dma.o
+ .group         0x00000000        0xc build/./dma.o
+ .group         0x00000000        0xc build/./dma.o
+ .group         0x00000000        0xc build/./dma.o
+ .group         0x00000000        0xc build/./dma.o
+ .debug_macro   0x00000000      0x850 build/./dma.o
+ .debug_macro   0x00000000       0x16 build/./dma.o
+ .debug_macro   0x00000000       0x82 build/./dma.o
+ .debug_macro   0x00000000       0x16 build/./dma.o
+ .debug_macro   0x00000000       0x22 build/./dma.o
+ .debug_macro   0x00000000       0x50 build/./dma.o
+ .debug_macro   0x00000000       0x22 build/./dma.o
+ .debug_macro   0x00000000       0x3a build/./dma.o
+ .debug_macro   0x00000000       0x64 build/./dma.o
+ .group         0x00000000        0xc build/./serial.o
+ .group         0x00000000        0xc build/./serial.o
+ .group         0x00000000        0xc build/./serial.o
+ .group         0x00000000        0xc build/./serial.o
+ .group         0x00000000        0xc build/./serial.o
+ .group         0x00000000        0xc build/./serial.o
+ .group         0x00000000        0xc build/./serial.o
+ .group         0x00000000        0xc build/./serial.o
+ .group         0x00000000        0xc build/./serial.o
+ .group         0x00000000        0xc build/./serial.o
+ .debug_macro   0x00000000      0x850 build/./serial.o
+ .debug_macro   0x00000000       0x16 build/./serial.o
+ .debug_macro   0x00000000       0x82 build/./serial.o
+ .debug_macro   0x00000000       0x22 build/./serial.o
+ .debug_macro   0x00000000       0x16 build/./serial.o
+ .debug_macro   0x00000000       0x52 build/./serial.o
+ .debug_macro   0x00000000       0x50 build/./serial.o
+ .debug_macro   0x00000000       0x22 build/./serial.o
+ .debug_macro   0x00000000       0x3a build/./serial.o
+ .debug_macro   0x00000000       0x64 build/./serial.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD build/./timer.o
+LOAD build/./pic.o
+LOAD build/./fdc.o
+LOAD build/./block.o
+LOAD build/./dma.o
+LOAD build/./serial.o
+
+.interp
+ *(.interp)
+
+.note.gnu.build-id
+ *(.note.gnu.build-id)
+
+.hash
+ *(.hash)
+
+.gnu.hash
+ *(.gnu.hash)
+
+.dynsym
+ *(.dynsym)
+
+.dynstr
+ *(.dynstr)
+
+.gnu.version
+ *(.gnu.version)
+
+.gnu.version_d
+ *(.gnu.version_d)
+
+.gnu.version_r
+ *(.gnu.version_r)
+
+.rel.init
+ *(.rel.init)
+
+.rel.text
+ *(.rel.text)
+
+.rel.fini
+ *(.rel.fini)
+
+.rel.rodata
+ *(.rel.rodata)
+
+.rel.data.rel.ro
+ *(.rel.data.rel.ro)
+
+.rel.data
+ *(.rel.data)
+
+.rel.tdata
+ *(.rel.tdata)
+
+.rel.tbss
+ *(.rel.tbss)
+
+.rel.ctors
+ *(.rel.ctors)
+
+.rel.dtors
+ *(.rel.dtors)
+
+.rel.got
+ *(.rel.got)
+
+.rel.bss
+ *(.rel.bss)
+
+.rel.ifunc
+ *(.rel.ifunc)
+
+.rel.plt
+ *(.rel.plt)
+
+.relr.dyn
+ *(.relr.dyn)
+
+.init
+ *(SORT_NONE(.init))
+
+.plt
+ *(.plt)
+
+.plt.got
+ *(.plt.got)
+
+.plt.sec
+ *(.plt.sec)
+
+.text           0x00000000     0x19bd
+ *(.text .stub)
+ .text          0x00000000      0x467 build/./timer.o
+                0x0000001f                init_system_timer
+                0x00000268                get_system_tick_count
+                0x00000272                sleep
+ .text          0x00000467       0xf1 build/./pic.o
+                0x00000486                pic_init
+                0x00000528                pic_send_eoi
+ .text          0x00000558      0x7cc build/./fdc.o
+                0x00000abc                fdc_init
+                0x00000b1e                fdc_reset
+                0x00000b8c                fdc_read_sector
+                0x00000c49                fdc_lba_to_chs
+                0x00000cf8                fdc_set_drive
+                0x00000d18                fdc_get_drive
+ .text          0x00000d24      0x442 build/./block.o
+                0x00000d24                blkdev_register
+                0x00000fa4                blkdev_get_by_name
+                0x00001091                blkread
+ .text          0x00001166      0x55b build/./dma.o
+                0x00001185                dma_set_address
+                0x00001264                dma_set_count
+                0x00001343                dma_set_external_pagereg
+                0x000013fa                dma_set_mode
+                0x000014b7                dma_setup_read
+                0x000014d8                dma_setup_write
+                0x000014f9                dma_mask_channel
+                0x00001592                dma_unmask_channel
+                0x00001625                dma_unmask_all
+                0x00001637                dma_reset_flipflop
+                0x00001666                dma_reset
+                0x00001695                dma_disable
+ .text          0x000016c1      0x2fc build/./serial.o
+                0x000016fd                serial_init
+                0x000017e2                serial_putc
+                0x0000181e                serial_puts
+                0x0000185d                serial_getc
+ *(.gnu.warning)
+
+.fini
+ *(SORT_NONE(.fini))
+
+.rodata         0x00000000      0x572
+ *(.rodata)
+ .rodata        0x00000000      0x1a0 build/./timer.o
+ .rodata        0x000001a0        0x4 build/./fdc.o
+ .rodata        0x000001a4      0x200 build/./block.o
+ .rodata        0x000003a4      0x160 build/./dma.o
+ .rodata        0x00000504       0x6e build/./serial.o
+
+.rodata1
+ *(.rodata1)
+
+.eh_frame_hdr
+ *(.eh_frame_hdr)
+
+.eh_frame       0x00000000      0x894
+ *(.eh_frame)
+ .eh_frame      0x00000000       0xb8 build/./timer.o
+ .eh_frame      0x000000b8       0x78 build/./pic.o
+ .eh_frame      0x00000130      0x35c build/./fdc.o
+ .eh_frame      0x0000048c       0x78 build/./block.o
+ .eh_frame      0x00000504      0x1b8 build/./dma.o
+ .eh_frame      0x000006bc      0x1d8 build/./serial.o
+
+.sframe
+ *(.sframe)
+
+.gcc_except_table
+ *(.gcc_except_table)
+
+.gnu_extab
+ *(.gnu_extab*)
+
+.exception_ranges
+ *(.exception_ranges)
+
+.eh_frame
+ *(.eh_frame)
+
+.sframe
+ *(.sframe)
+
+.gnu_extab
+ *(.gnu_extab)
+
+.gcc_except_table
+ *(.gcc_except_table)
+
+.exception_ranges
+ *(.exception_ranges)
+
+.tdata
+ *(.tdata)
+
+.tbss
+ *(.tbss)
+
+.jcr
+ *(.jcr)
+
+.dynamic
+ *(.dynamic)
+
+.got
+ *(.got)
+
+.got.plt
+ *(.got.plt)
+
+.data           0x00000000        0x4
+ *(.data)
+ .data          0x00000000        0x0 build/./timer.o
+ .data          0x00000000        0x0 build/./pic.o
+ .data          0x00000000        0x0 build/./fdc.o
+ .data          0x00000000        0x4 build/./block.o
+ .data          0x00000004        0x0 build/./dma.o
+ .data          0x00000004        0x0 build/./serial.o
+
+.data1
+ *(.data1)
+
+.bss            0x00000000       0x25
+ *(.bss)
+ .bss           0x00000000        0xd build/./timer.o
+ .bss           0x0000000d        0x0 build/./pic.o
+ *fill*         0x0000000d        0x3 
+ .bss           0x00000010        0xc build/./fdc.o
+ .bss           0x0000001c        0x8 build/./block.o
+ .bss           0x00000024        0x0 build/./dma.o
+ .bss           0x00000024        0x1 build/./serial.o
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x00000000      0x108
+ *(.comment)
+ .comment       0x00000000       0x2c build/./timer.o
+ .comment       0x0000002c       0x2c build/./pic.o
+ .comment       0x00000058       0x2c build/./fdc.o
+ .comment       0x00000084       0x2c build/./block.o
+ .comment       0x000000b0       0x2c build/./dma.o
+ .comment       0x000000dc       0x2c build/./serial.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./timer.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./timer.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./timer.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./timer.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./timer.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./timer.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./timer.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./timer.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./timer.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./timer.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./timer.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./timer.o
+
+.note.GNU-stack
+                0x00000000        0x0
+ .note.GNU-stack
+                0x00000000        0x0 build/./timer.o
+ .note.GNU-stack
+                0x00000000        0x0 build/./pic.o
+ .note.GNU-stack
+                0x00000000        0x0 build/./fdc.o
+ .note.GNU-stack
+                0x00000000        0x0 build/./block.o
+ .note.GNU-stack
+                0x00000000        0x0 build/./dma.o
+ .note.GNU-stack
+                0x00000000        0x0 build/./serial.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./fdc.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./fdc.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./fdc.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./fdc.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./fdc.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./block.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./dma.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc build/./serial.o
+
+.gnu.build.attributes
+ *(.gnu.build.attributes)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x00000000       0xc0
+ *(.debug_aranges)
+ .debug_aranges
+                0x00000000       0x20 build/./timer.o
+ .debug_aranges
+                0x00000020       0x20 build/./pic.o
+ .debug_aranges
+                0x00000040       0x20 build/./fdc.o
+ .debug_aranges
+                0x00000060       0x20 build/./block.o
+ .debug_aranges
+                0x00000080       0x20 build/./dma.o
+ .debug_aranges
+                0x000000a0       0x20 build/./serial.o
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x00000000     0x1b6e
+ *(.debug_info)
+ .debug_info    0x00000000      0x419 build/./timer.o
+ .debug_info    0x00000419      0x106 build/./pic.o
+ .debug_info    0x0000051f      0xa15 build/./fdc.o
+ .debug_info    0x00000f34      0x3c8 build/./block.o
+ .debug_info    0x000012fc      0x3e7 build/./dma.o
+ .debug_info    0x000016e3      0x48b build/./serial.o
+
+.debug_abbrev   0x00000000      0xa19
+ *(.debug_abbrev)
+ .debug_abbrev  0x00000000      0x195 build/./timer.o
+ .debug_abbrev  0x00000195       0x81 build/./pic.o
+ .debug_abbrev  0x00000216      0x362 build/./fdc.o
+ .debug_abbrev  0x00000578      0x191 build/./block.o
+ .debug_abbrev  0x00000709      0x123 build/./dma.o
+ .debug_abbrev  0x0000082c      0x1ed build/./serial.o
+
+.debug_line     0x00000000     0x1493
+ *(.debug_line)
+ .debug_line    0x00000000      0x387 build/./timer.o
+ .debug_line    0x00000387      0x15e build/./pic.o
+ .debug_line    0x000004e5      0x4cc build/./fdc.o
+ .debug_line    0x000009b1      0x3d8 build/./block.o
+ .debug_line    0x00000d89      0x42e build/./dma.o
+ .debug_line    0x000011b7      0x2dc build/./serial.o
+
+.debug_frame
+ *(.debug_frame)
+
+.debug_str      0x00000000    0x177e9
+ *(.debug_str)
+ .debug_str     0x00000000     0x4000 build/./timer.o
+ .debug_str     0x00004000     0x332f build/./pic.o
+ .debug_str     0x0000732f     0x4e61 build/./fdc.o
+ .debug_str     0x0000c190     0x3519 build/./block.o
+ .debug_str     0x0000f6a9     0x3f42 build/./dma.o
+ .debug_str     0x000135eb     0x41fe build/./serial.o
+
+.debug_loc
+ *(.debug_loc)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges
+ *(.debug_ranges)
+
+.debug_addr
+ *(.debug_addr)
+
+.debug_line_str
+ *(.debug_line_str)
+
+.debug_loclists
+ *(.debug_loclists)
+
+.debug_macro    0x00000000      0x3fe
+ *(.debug_macro)
+ .debug_macro   0x00000000       0xce build/./timer.o
+ .debug_macro   0x000000ce       0x4a build/./pic.o
+ .debug_macro   0x00000118       0xdd build/./fdc.o
+ .debug_macro   0x000001f5       0xac build/./block.o
+ .debug_macro   0x000002a1       0xaa build/./dma.o
+ .debug_macro   0x0000034b       0xb3 build/./serial.o
+
+.debug_names
+ *(.debug_names)
+
+.debug_rnglists
+ *(.debug_rnglists)
+
+.debug_str_offsets
+ *(.debug_str_offsets)
+
+.debug_sup
+ *(.debug_sup)
+
+.gnu.attributes
+ *(.gnu.attributes)
+OUTPUT(driver.o elf32-i386)
+
+.debug_macro    0x00000000      0x850
+ .debug_macro   0x00000000      0x850 build/./timer.o
+
+.debug_macro    0x00000000       0x16
+ .debug_macro   0x00000000       0x16 build/./timer.o
+
+.debug_macro    0x00000000       0x82
+ .debug_macro   0x00000000       0x82 build/./timer.o
+
+.debug_macro    0x00000000       0x94
+ .debug_macro   0x00000000       0x94 build/./timer.o
+
+.debug_macro    0x00000000       0x52
+ .debug_macro   0x00000000       0x52 build/./timer.o
+
+.debug_macro    0x00000000       0xa6
+ .debug_macro   0x00000000       0xa6 build/./timer.o
+
+.debug_macro    0x00000000       0x16
+ .debug_macro   0x00000000       0x16 build/./timer.o
+
+.debug_macro    0x00000000       0x4a
+ .debug_macro   0x00000000       0x4a build/./timer.o
+
+.debug_macro    0x00000000       0x22
+ .debug_macro   0x00000000       0x22 build/./timer.o
+
+.debug_macro    0x00000000       0x22
+ .debug_macro   0x00000000       0x22 build/./timer.o
+
+.debug_macro    0x00000000       0x3a
+ .debug_macro   0x00000000       0x3a build/./timer.o
+
+.debug_macro    0x00000000       0x64
+ .debug_macro   0x00000000       0x64 build/./timer.o
+
+.debug_macro    0x00000000      0x1d2
+ .debug_macro   0x00000000      0x1d2 build/./fdc.o
+
+.debug_macro    0x00000000      0x1c3
+ .debug_macro   0x00000000      0x1c3 build/./fdc.o
+
+.debug_macro    0x00000000       0x10
+ .debug_macro   0x00000000       0x10 build/./fdc.o
+
+.debug_macro    0x00000000       0x58
+ .debug_macro   0x00000000       0x58 build/./fdc.o
+
+.debug_macro    0x00000000       0x50
+ .debug_macro   0x00000000       0x50 build/./fdc.o
+
+.debug_macro    0x00000000       0x40
+ .debug_macro   0x00000000       0x40 build/./block.o
+
+.debug_macro    0x00000000      0x1bd
+ .debug_macro   0x00000000      0x1bd build/./dma.o
+
+.debug_macro    0x00000000      0x1e3
+ .debug_macro   0x00000000      0x1e3 build/./serial.o

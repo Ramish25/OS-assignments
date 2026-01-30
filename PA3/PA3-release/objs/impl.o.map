@@ -1,0 +1,689 @@
+
+Discarded input sections
+
+ .group         0x00000000        0xc idt.o
+ .group         0x00000000        0xc idt.o
+ .group         0x00000000        0xc idt.o
+ .debug_macro   0x00000000      0x838 idt.o
+ .debug_macro   0x00000000       0x16 idt.o
+ .debug_macro   0x00000000       0x82 idt.o
+ .group         0x00000000        0xc tty.o
+ .group         0x00000000        0xc tty.o
+ .group         0x00000000        0xc tty.o
+ .group         0x00000000        0xc tty.o
+ .group         0x00000000        0xc tty.o
+ .group         0x00000000        0xc tty.o
+ .group         0x00000000        0xc tty.o
+ .group         0x00000000        0xc tty.o
+ .debug_macro   0x00000000      0x838 tty.o
+ .debug_macro   0x00000000       0x16 tty.o
+ .debug_macro   0x00000000       0x82 tty.o
+ .debug_macro   0x00000000       0x16 tty.o
+ .debug_macro   0x00000000       0x22 tty.o
+ .debug_macro   0x00000000       0x50 tty.o
+ .debug_macro   0x00000000       0x22 tty.o
+ .debug_macro   0x00000000       0x64 tty.o
+ .group         0x00000000        0xc interrupts.o
+ .group         0x00000000        0xc interrupts.o
+ .group         0x00000000        0xc interrupts.o
+ .group         0x00000000        0xc interrupts.o
+ .group         0x00000000        0xc interrupts.o
+ .group         0x00000000        0xc interrupts.o
+ .group         0x00000000        0xc interrupts.o
+ .group         0x00000000        0xc interrupts.o
+ .debug_macro   0x00000000      0x838 interrupts.o
+ .debug_macro   0x00000000       0x16 interrupts.o
+ .debug_macro   0x00000000       0x82 interrupts.o
+ .debug_macro   0x00000000       0x16 interrupts.o
+ .debug_macro   0x00000000       0x52 interrupts.o
+ .debug_macro   0x00000000       0x22 interrupts.o
+ .debug_macro   0x00000000       0x40 interrupts.o
+ .debug_macro   0x00000000       0x64 interrupts.o
+ .group         0x00000000        0xc vga.o
+ .group         0x00000000        0xc vga.o
+ .group         0x00000000        0xc vga.o
+ .group         0x00000000        0xc vga.o
+ .group         0x00000000        0xc vga.o
+ .group         0x00000000        0xc vga.o
+ .debug_macro   0x00000000      0x838 vga.o
+ .debug_macro   0x00000000       0x16 vga.o
+ .debug_macro   0x00000000       0x82 vga.o
+ .debug_macro   0x00000000       0x16 vga.o
+ .debug_macro   0x00000000       0x3a vga.o
+ .debug_macro   0x00000000       0x50 vga.o
+ .group         0x00000000        0xc keyboard.o
+ .group         0x00000000        0xc keyboard.o
+ .group         0x00000000        0xc keyboard.o
+ .group         0x00000000        0xc keyboard.o
+ .group         0x00000000        0xc keyboard.o
+ .group         0x00000000        0xc keyboard.o
+ .group         0x00000000        0xc keyboard.o
+ .group         0x00000000        0xc keyboard.o
+ .group         0x00000000        0xc keyboard.o
+ .group         0x00000000        0xc keyboard.o
+ .group         0x00000000        0xc keyboard.o
+ .debug_macro   0x00000000      0x838 keyboard.o
+ .debug_macro   0x00000000       0x16 keyboard.o
+ .debug_macro   0x00000000       0x82 keyboard.o
+ .debug_macro   0x00000000       0x16 keyboard.o
+ .debug_macro   0x00000000       0x22 keyboard.o
+ .debug_macro   0x00000000      0x166 keyboard.o
+ .debug_macro   0x00000000       0x50 keyboard.o
+ .debug_macro   0x00000000       0x52 keyboard.o
+ .debug_macro   0x00000000       0x22 keyboard.o
+ .debug_macro   0x00000000       0x3a keyboard.o
+ .debug_macro   0x00000000       0x64 keyboard.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD syscall.o
+LOAD idt.o
+LOAD tty.o
+LOAD isr.o
+LOAD interrupts.o
+LOAD vga.o
+LOAD keyboard.o
+
+.interp
+ *(.interp)
+
+.note.gnu.build-id
+ *(.note.gnu.build-id)
+
+.hash
+ *(.hash)
+
+.gnu.hash
+ *(.gnu.hash)
+
+.dynsym
+ *(.dynsym)
+
+.dynstr
+ *(.dynstr)
+
+.gnu.version
+ *(.gnu.version)
+
+.gnu.version_d
+ *(.gnu.version_d)
+
+.gnu.version_r
+ *(.gnu.version_r)
+
+.rel.init
+ *(.rel.init)
+
+.rel.text
+ *(.rel.text)
+
+.rel.fini
+ *(.rel.fini)
+
+.rel.rodata
+ *(.rel.rodata)
+
+.rel.data.rel.ro
+ *(.rel.data.rel.ro)
+
+.rel.data
+ *(.rel.data)
+
+.rel.tdata
+ *(.rel.tdata)
+
+.rel.tbss
+ *(.rel.tbss)
+
+.rel.ctors
+ *(.rel.ctors)
+
+.rel.dtors
+ *(.rel.dtors)
+
+.rel.got
+ *(.rel.got)
+
+.rel.bss
+ *(.rel.bss)
+
+.rel.ifunc
+ *(.rel.ifunc)
+
+.rel.plt
+ *(.rel.plt)
+
+.relr.dyn
+ *(.relr.dyn)
+
+.init
+ *(SORT_NONE(.init))
+
+.plt
+ *(.plt)
+
+.plt.got
+ *(.plt.got)
+
+.plt.sec
+ *(.plt.sec)
+
+.text           0x00000000     0x1995
+ *(.text .stub)
+ .text          0x00000000       0xc5 syscall.o
+                0x00000000                syscall_init
+ .text          0x000000c5      0x57f idt.o
+                0x00000113                idt_init
+                0x0000063a                get_idt_ptr
+ .text          0x00000644      0x63b tty.o
+                0x00000644                tty_init
+                0x00000657                terminal_getc
+                0x0000067f                terminal_read
+                0x000006e4                terminal_stdin_init
+                0x000006f2                terminal_move_cursor
+                0x00000754                terminal_clear_scr
+                0x000007fa                terminal_clear_log
+                0x000008a0                terminal_setcolor
+                0x000008b8                terminal_get_colour
+                0x000008c4                terminal_settext_color
+                0x000008fc                terminal_setbg_color
+                0x00000934                terminal_reset_color
+                0x0000095b                terminal_stdout_init
+                0x0000099e                terminal_putc
+                0x00000c12                terminal_write
+                0x00000c59                terminal_writestring
+ .text          0x00000c7f      0x191 isr.o
+                0x00000c7f                isr0
+                0x00000c88                isr1
+                0x00000c91                isr2
+                0x00000c9a                isr3
+                0x00000ca3                isr4
+                0x00000cac                isr5
+                0x00000cb5                isr6
+                0x00000cbe                isr7
+                0x00000cc7                isr8
+                0x00000cce                isr9
+                0x00000cd7                isr10
+                0x00000cde                isr11
+                0x00000ce5                isr12
+                0x00000cec                isr13
+                0x00000cf3                isr14
+                0x00000cfa                isr15
+                0x00000d03                isr16
+                0x00000d0c                isr17
+                0x00000d13                isr18
+                0x00000d1c                isr19
+                0x00000d25                isr20
+                0x00000d2e                isr21
+                0x00000d35                isr22
+                0x00000d3e                isr23
+                0x00000d47                isr24
+                0x00000d50                isr25
+                0x00000d59                isr26
+                0x00000d62                isr27
+                0x00000d6b                isr28
+                0x00000d71                isr29
+                0x00000d77                isr30
+                0x00000d7d                isr31
+                0x00000d83                isr32
+                0x00000d89                isr33
+                0x00000d8f                isr34
+                0x00000d95                isr35
+                0x00000d9b                isr36
+                0x00000da1                isr37
+                0x00000da7                isr38
+                0x00000dad                isr39
+                0x00000db3                isr40
+                0x00000db9                isr41
+                0x00000dbf                isr42
+                0x00000dc5                isr43
+                0x00000dcb                isr44
+                0x00000dd1                isr45
+                0x00000dd7                isr46
+                0x00000ddd                isr47
+                0x00000de3                isr128
+ .text          0x00000e10       0xff interrupts.o
+                0x00000e37                setup_x86_interrutps
+                0x00000e6c                register_interrupt_handler
+                0x00000e89                unregister_interrupt_handler
+                0x00000ea7                get_interrupt_handler
+                0x00000ec0                interrupt_dispatch
+ .text          0x00000f0f      0x142 vga.o
+                0x00000f2e                vga_entry_color
+                0x00000f40                vga_entry
+                0x00000f61                vga_move_cursor_to
+                0x00000fea                vga_putentry_at
+                0x00001047                vga_get_screen_buffer
+ .text          0x00001051      0x944 keyboard.o
+                0x0000157c                kbd_init
+                0x0000161c                kbd_get_lastscancode
+                0x00001628                kbd_get_lastkey
+                0x00001650                kbd_getlastkey_buf
+                0x00001663                kbd_clear_lastkey
+                0x00001670                kbd_keycode_to_ascii
+                0x000017a3                kbd_get_numlock
+                0x000017af                kbd_get_capslock
+                0x000017bb                kbd_get_scrolllock
+                0x000017c7                kbd_get_shift
+                0x000017d3                kbd_get_ctrl
+                0x000017df                kbd_get_alt
+                0x000017eb                kbd_ignore_resend
+                0x000017f8                kbd_should_resend
+                0x00001804                kbd_set_leds
+                0x00001888                kbd_self_test
+                0x000018b4                kbd_bat_result
+                0x000018c0                kbd_diag_result
+                0x000018cc                kbd_is_enabled
+                0x000018d8                kbd_setstate
+ *(.gnu.warning)
+
+.fini
+ *(SORT_NONE(.fini))
+
+.rodata         0x00000000      0x3ab
+ *(.rodata)
+ .rodata        0x00000000       0x28 syscall.o
+ *fill*         0x00000028       0x18 
+ .rodata        0x00000040      0x36b keyboard.o
+
+.rodata1
+ *(.rodata1)
+
+.eh_frame_hdr
+ *(.eh_frame_hdr)
+
+.eh_frame       0x00000000      0x8cc
+ *(.eh_frame)
+ .eh_frame      0x00000000       0x64 syscall.o
+ .eh_frame      0x00000064       0x78 idt.o
+ .eh_frame      0x000000dc      0x224 tty.o
+ .eh_frame      0x00000300       0xf8 interrupts.o
+ .eh_frame      0x000003f8       0xd8 vga.o
+ .eh_frame      0x000004d0      0x3fc keyboard.o
+
+.sframe
+ *(.sframe)
+
+.gcc_except_table
+ *(.gcc_except_table)
+
+.gnu_extab
+ *(.gnu_extab*)
+
+.exception_ranges
+ *(.exception_ranges)
+
+.eh_frame
+ *(.eh_frame)
+
+.sframe
+ *(.sframe)
+
+.gnu_extab
+ *(.gnu_extab)
+
+.gcc_except_table
+ *(.gcc_except_table)
+
+.exception_ranges
+ *(.exception_ranges)
+
+.tdata
+ *(.tdata)
+
+.tbss
+ *(.tbss)
+
+.jcr
+ *(.jcr)
+
+.dynamic
+ *(.dynamic)
+
+.got
+ *(.got)
+
+.got.plt
+ *(.got.plt)
+
+.data           0x00000000       0x18
+ *(.data)
+ .data          0x00000000       0x14 syscall.o
+ .data          0x00000014        0x0 idt.o
+ .data          0x00000014        0x0 tty.o
+ .data          0x00000014        0x0 isr.o
+ .data          0x00000014        0x0 interrupts.o
+ .data          0x00000014        0x4 vga.o
+ .data          0x00000018        0x0 keyboard.o
+
+.data1
+ *(.data1)
+
+.bss            0x00000000      0xd49
+ *(.bss)
+ .bss           0x00000000        0x0 syscall.o
+ .bss           0x00000000      0x806 idt.o
+                0x00000000                idt
+                0x00000800                idt_ptr
+ *fill*         0x00000806        0x2 
+ .bss           0x00000808        0xc tty.o
+ .bss           0x00000814        0x0 isr.o
+ *fill*         0x00000814        0xc 
+ .bss           0x00000820      0x400 interrupts.o
+ .bss           0x00000c20        0x0 vga.o
+ .bss           0x00000c20      0x129 keyboard.o
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x00000000      0x114
+ *(.comment)
+ .comment       0x00000000       0x2e syscall.o
+ .comment       0x0000002e       0x2e idt.o
+ .comment       0x0000005c       0x2e tty.o
+ .comment       0x0000008a       0x2e interrupts.o
+ .comment       0x000000b8       0x2e vga.o
+ .comment       0x000000e6       0x2e keyboard.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc syscall.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc syscall.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc syscall.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc syscall.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc syscall.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc syscall.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc syscall.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc syscall.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc syscall.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc syscall.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc syscall.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc syscall.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc syscall.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc syscall.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc syscall.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc syscall.o
+
+.note.GNU-stack
+                0x00000000        0x0
+ .note.GNU-stack
+                0x00000000        0x0 syscall.o
+ .note.GNU-stack
+                0x00000000        0x0 idt.o
+ .note.GNU-stack
+                0x00000000        0x0 tty.o
+ .note.GNU-stack
+                0x00000000        0x0 interrupts.o
+ .note.GNU-stack
+                0x00000000        0x0 vga.o
+ .note.GNU-stack
+                0x00000000        0x0 keyboard.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc idt.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc tty.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc tty.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc interrupts.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc interrupts.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc interrupts.o
+
+.gnu.build.attributes
+ *(.gnu.build.attributes)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x00000000       0xe0
+ *(.debug_aranges)
+ .debug_aranges
+                0x00000000       0x20 syscall.o
+ .debug_aranges
+                0x00000020       0x20 idt.o
+ .debug_aranges
+                0x00000040       0x20 tty.o
+ .debug_aranges
+                0x00000060       0x20 isr.o
+ .debug_aranges
+                0x00000080       0x20 interrupts.o
+ .debug_aranges
+                0x000000a0       0x20 vga.o
+ .debug_aranges
+                0x000000c0       0x20 keyboard.o
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x00000000     0x2227
+ *(.debug_info)
+ .debug_info    0x00000000      0x34a syscall.o
+ .debug_info    0x0000034a      0x488 idt.o
+ .debug_info    0x000007d2      0x93d tty.o
+ .debug_info    0x0000110f       0x26 isr.o
+ .debug_info    0x00001135      0x30a interrupts.o
+ .debug_info    0x0000143f      0x25b vga.o
+ .debug_info    0x0000169a      0xb8d keyboard.o
+
+.debug_abbrev   0x00000000      0xacd
+ *(.debug_abbrev)
+ .debug_abbrev  0x00000000      0x184 syscall.o
+ .debug_abbrev  0x00000184      0x12e idt.o
+ .debug_abbrev  0x000002b2      0x1fd tty.o
+ .debug_abbrev  0x000004af       0x14 isr.o
+ .debug_abbrev  0x000004c3      0x1a5 interrupts.o
+ .debug_abbrev  0x00000668      0x138 vga.o
+ .debug_abbrev  0x000007a0      0x32d keyboard.o
+
+.debug_line     0x00000000     0x13de
+ *(.debug_line)
+ .debug_line    0x00000000      0x2fd syscall.o
+ .debug_line    0x000002fd      0x1a1 idt.o
+ .debug_line    0x0000049e      0x4d8 tty.o
+ .debug_line    0x00000976       0x78 isr.o
+ .debug_line    0x000009ee      0x24c interrupts.o
+ .debug_line    0x00000c3a      0x1cf vga.o
+ .debug_line    0x00000e09      0x5d5 keyboard.o
+
+.debug_frame
+ *(.debug_frame)
+
+.debug_str      0x00000000    0x16bb0
+ *(.debug_str)
+ .debug_str     0x00000000     0x4234 syscall.o
+ .debug_str     0x00004234     0x2edd idt.o
+ .debug_str     0x00007111     0x448a tty.o
+ .debug_str     0x0000b59b       0x40 isr.o
+ .debug_str     0x0000b5db     0x3bf3 interrupts.o
+ .debug_str     0x0000f1ce     0x3287 vga.o
+ .debug_str     0x00012455     0x475b keyboard.o
+
+.debug_loc
+ *(.debug_loc)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges
+ *(.debug_ranges)
+
+.debug_addr
+ *(.debug_addr)
+
+.debug_line_str
+ *(.debug_line_str)
+
+.debug_loclists
+ *(.debug_loclists)
+
+.debug_macro    0x00000000      0x39c
+ *(.debug_macro)
+ .debug_macro   0x00000000       0xe6 syscall.o
+ .debug_macro   0x000000e6       0x58 idt.o
+ .debug_macro   0x0000013e       0xa4 tty.o
+ .debug_macro   0x000001e2       0xad interrupts.o
+ .debug_macro   0x0000028f       0x54 vga.o
+ .debug_macro   0x000002e3       0xb9 keyboard.o
+
+.debug_names
+ *(.debug_names)
+
+.debug_rnglists
+ *(.debug_rnglists)
+
+.debug_str_offsets
+ *(.debug_str_offsets)
+
+.debug_sup
+ *(.debug_sup)
+
+.gnu.attributes
+ *(.gnu.attributes)
+OUTPUT(impl.o elf32-i386)
+
+.debug_macro    0x00000000      0x838
+ .debug_macro   0x00000000      0x838 syscall.o
+
+.debug_macro    0x00000000       0x16
+ .debug_macro   0x00000000       0x16 syscall.o
+
+.debug_macro    0x00000000       0x82
+ .debug_macro   0x00000000       0x82 syscall.o
+
+.debug_macro    0x00000000       0x16
+ .debug_macro   0x00000000       0x16 syscall.o
+
+.debug_macro    0x00000000       0x52
+ .debug_macro   0x00000000       0x52 syscall.o
+
+.debug_macro    0x00000000       0x2e
+ .debug_macro   0x00000000       0x2e syscall.o
+
+.debug_macro    0x00000000       0x50
+ .debug_macro   0x00000000       0x50 syscall.o
+
+.debug_macro    0x00000000       0x3a
+ .debug_macro   0x00000000       0x3a syscall.o
+
+.debug_macro    0x00000000       0x22
+ .debug_macro   0x00000000       0x22 syscall.o
+
+.debug_macro    0x00000000       0x76
+ .debug_macro   0x00000000       0x76 syscall.o
+
+.debug_macro    0x00000000       0x8e
+ .debug_macro   0x00000000       0x8e syscall.o
+
+.debug_macro    0x00000000       0x3a
+ .debug_macro   0x00000000       0x3a syscall.o
+
+.debug_macro    0x00000000       0x10
+ .debug_macro   0x00000000       0x10 syscall.o
+
+.debug_macro    0x00000000       0x40
+ .debug_macro   0x00000000       0x40 syscall.o
+
+.debug_macro    0x00000000       0x22
+ .debug_macro   0x00000000       0x22 syscall.o
+
+.debug_macro    0x00000000       0x64
+ .debug_macro   0x00000000       0x64 syscall.o
+
+.debug_macro    0x00000000       0x40
+ .debug_macro   0x00000000       0x40 idt.o
+
+.debug_macro    0x00000000       0x40
+ .debug_macro   0x00000000       0x40 tty.o
+
+.debug_macro    0x00000000      0x166
+ .debug_macro   0x00000000      0x166 tty.o
+
+.debug_macro    0x00000000       0x4a
+ .debug_macro   0x00000000       0x4a interrupts.o
+
+.debug_macro    0x00000000       0x46
+ .debug_macro   0x00000000       0x46 interrupts.o
+
+.debug_macro    0x00000000       0xa6
+ .debug_macro   0x00000000       0xa6 interrupts.o

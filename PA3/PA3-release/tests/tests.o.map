@@ -1,0 +1,563 @@
+
+Discarded input sections
+
+ .group         0x00000000        0xc proc/test_proc.o
+ .group         0x00000000        0xc proc/test_proc.o
+ .group         0x00000000        0xc proc/test_proc.o
+ .group         0x00000000        0xc proc/test_proc.o
+ .group         0x00000000        0xc proc/test_proc.o
+ .group         0x00000000        0xc proc/test_proc.o
+ .group         0x00000000        0xc proc/test_proc.o
+ .debug_macro   0x00000000      0x850 proc/test_proc.o
+ .debug_macro   0x00000000       0x16 proc/test_proc.o
+ .debug_macro   0x00000000       0x82 proc/test_proc.o
+ .debug_macro   0x00000000       0x22 proc/test_proc.o
+ .debug_macro   0x00000000       0x16 proc/test_proc.o
+ .debug_macro   0x00000000       0x22 proc/test_proc.o
+ .debug_macro   0x00000000       0x34 proc/test_proc.o
+ .group         0x00000000        0xc proc/test_timer.o
+ .group         0x00000000        0xc proc/test_timer.o
+ .group         0x00000000        0xc proc/test_timer.o
+ .group         0x00000000        0xc proc/test_timer.o
+ .group         0x00000000        0xc proc/test_timer.o
+ .debug_macro   0x00000000      0x850 proc/test_timer.o
+ .debug_macro   0x00000000       0x16 proc/test_timer.o
+ .debug_macro   0x00000000       0x82 proc/test_timer.o
+ .debug_macro   0x00000000       0x16 proc/test_timer.o
+ .debug_macro   0x00000000       0x22 proc/test_timer.o
+ .group         0x00000000        0xc proc/test_elf.o
+ .group         0x00000000        0xc proc/test_elf.o
+ .group         0x00000000        0xc proc/test_elf.o
+ .group         0x00000000        0xc proc/test_elf.o
+ .group         0x00000000        0xc proc/test_elf.o
+ .group         0x00000000        0xc proc/test_elf.o
+ .group         0x00000000        0xc proc/test_elf.o
+ .group         0x00000000        0xc proc/test_elf.o
+ .group         0x00000000        0xc proc/test_elf.o
+ .group         0x00000000        0xc proc/test_elf.o
+ .group         0x00000000        0xc proc/test_elf.o
+ .debug_macro   0x00000000      0x850 proc/test_elf.o
+ .debug_macro   0x00000000       0x16 proc/test_elf.o
+ .debug_macro   0x00000000       0x82 proc/test_elf.o
+ .debug_macro   0x00000000       0x16 proc/test_elf.o
+ .debug_macro   0x00000000       0x22 proc/test_elf.o
+ .debug_macro   0x00000000       0x76 proc/test_elf.o
+ .debug_macro   0x00000000       0x8e proc/test_elf.o
+ .debug_macro   0x00000000       0x3a proc/test_elf.o
+ .debug_macro   0x00000000       0xe8 proc/test_elf.o
+ .debug_macro   0x00000000       0x22 proc/test_elf.o
+ .debug_macro   0x00000000       0x2e proc/test_elf.o
+ .group         0x00000000        0xc proc/test_tss.o
+ .group         0x00000000        0xc proc/test_tss.o
+ .group         0x00000000        0xc proc/test_tss.o
+ .group         0x00000000        0xc proc/test_tss.o
+ .group         0x00000000        0xc proc/test_tss.o
+ .group         0x00000000        0xc proc/test_tss.o
+ .debug_macro   0x00000000      0x850 proc/test_tss.o
+ .debug_macro   0x00000000       0x16 proc/test_tss.o
+ .debug_macro   0x00000000       0x82 proc/test_tss.o
+ .debug_macro   0x00000000       0x16 proc/test_tss.o
+ .debug_macro   0x00000000       0x22 proc/test_tss.o
+ .debug_macro   0x00000000       0x2e proc/test_tss.o
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD testmain.o
+LOAD proc/test_proc.o
+LOAD proc/test_timer.o
+LOAD proc/test_elf.o
+LOAD proc/test_tss.o
+
+.interp
+ *(.interp)
+
+.note.gnu.build-id
+ *(.note.gnu.build-id)
+
+.hash
+ *(.hash)
+
+.gnu.hash
+ *(.gnu.hash)
+
+.dynsym
+ *(.dynsym)
+
+.dynstr
+ *(.dynstr)
+
+.gnu.version
+ *(.gnu.version)
+
+.gnu.version_d
+ *(.gnu.version_d)
+
+.gnu.version_r
+ *(.gnu.version_r)
+
+.rel.init
+ *(.rel.init)
+
+.rel.text
+ *(.rel.text)
+
+.rel.fini
+ *(.rel.fini)
+
+.rel.rodata
+ *(.rel.rodata)
+
+.rel.data.rel.ro
+ *(.rel.data.rel.ro)
+
+.rel.data
+ *(.rel.data)
+
+.rel.tdata
+ *(.rel.tdata)
+
+.rel.tbss
+ *(.rel.tbss)
+
+.rel.ctors
+ *(.rel.ctors)
+
+.rel.dtors
+ *(.rel.dtors)
+
+.rel.got
+ *(.rel.got)
+
+.rel.bss
+ *(.rel.bss)
+
+.rel.ifunc
+ *(.rel.ifunc)
+
+.rel.plt
+ *(.rel.plt)
+
+.relr.dyn
+ *(.relr.dyn)
+
+.init
+ *(SORT_NONE(.init))
+
+.plt
+ *(.plt)
+
+.plt.got
+ *(.plt.got)
+
+.plt.sec
+ *(.plt.sec)
+
+.text           0x00000000     0x1983
+ *(.text .stub)
+ .text          0x00000000      0x1c5 testmain.o
+                0x00000000                utoa
+                0x000000b2                start_tests
+                0x00000136                read_command
+                0x000001a1                send_msg
+ .text          0x000001c5      0xe85 proc/test_proc.o
+                0x000001d3                test_process_create_nonnull
+                0x0000025c                test_process_create_different_priorities
+                0x00000385                test_process_name_handling
+                0x00000468                test_get_main_thread_nonnull
+                0x000004f0                test_thread_creation
+                0x00000587                test_multiple_thread_creation
+                0x000006f4                test_scheduler_get_current_thread
+                0x0000072c                test_scheduler_get_current_proc
+                0x00000774                test_scheduler_post_thread
+                0x0000083d                test_multiple_process_creation
+                0x0000097b                test_thread_destroy_safe
+                0x00000a33                test_scheduler_init_idempotent
+                0x00000a90                test_process_exit_safe
+                0x00000b3a                test_concurrent_scheduler_ops
+                0x00000c9d                test_many_threads_creation
+                0x00000f41                thread_test
+ .text          0x0000104a      0x44e proc/test_timer.o
+                0x0000104a                test_tick_count_incrementing
+                0x000011aa                test_sleep_duration
+                0x00001282                test_multiple_sleeps
+ .text          0x00001498      0x20a proc/test_elf.o
+                0x00001498                test_elf_check_valid_header
+                0x00001521                test_elf_load_program
+                0x00001631                test_elf_load_nonexistent
+ .text          0x000016a2      0x2e1 proc/test_tss.o
+                0x000016a2                test_tss_global_access
+                0x00001770                test_tss_esp0_update
+ *(.gnu.warning)
+
+.fini
+ *(SORT_NONE(.fini))
+
+.rodata         0x00000000      0xe9e
+ *(.rodata)
+ .rodata        0x00000000      0x298 testmain.o
+ .rodata        0x00000298      0x72d proc/test_proc.o
+ *fill*         0x000009c5        0x3 
+ .rodata        0x000009c8      0x202 proc/test_timer.o
+ *fill*         0x00000bca        0x2 
+ .rodata        0x00000bcc      0x19e proc/test_elf.o
+ *fill*         0x00000d6a        0x2 
+ .rodata        0x00000d6c      0x132 proc/test_tss.o
+
+.rodata1
+ *(.rodata1)
+
+.eh_frame_hdr
+ *(.eh_frame_hdr)
+
+.eh_frame       0x00000000      0x514
+ *(.eh_frame)
+ .eh_frame      0x00000000       0x94 testmain.o
+ .eh_frame      0x00000094      0x338 proc/test_proc.o
+ .eh_frame      0x000003cc       0x78 proc/test_timer.o
+ .eh_frame      0x00000444       0x78 proc/test_elf.o
+ .eh_frame      0x000004bc       0x58 proc/test_tss.o
+
+.sframe
+ *(.sframe)
+
+.gcc_except_table
+ *(.gcc_except_table)
+
+.gnu_extab
+ *(.gnu_extab*)
+
+.exception_ranges
+ *(.exception_ranges)
+
+.eh_frame
+ *(.eh_frame)
+
+.sframe
+ *(.sframe)
+
+.gnu_extab
+ *(.gnu_extab)
+
+.gcc_except_table
+ *(.gcc_except_table)
+
+.exception_ranges
+ *(.exception_ranges)
+
+.tdata
+ *(.tdata)
+
+.tbss
+ *(.tbss)
+
+.jcr
+ *(.jcr)
+
+.dynamic
+ *(.dynamic)
+
+.got
+ *(.got)
+
+.got.plt
+ *(.got.plt)
+
+.data           0x00000000       0xc8
+ *(.data)
+ .data          0x00000000       0xc8 testmain.o
+ .data          0x000000c8        0x0 proc/test_proc.o
+ .data          0x000000c8        0x0 proc/test_timer.o
+ .data          0x000000c8        0x0 proc/test_elf.o
+ .data          0x000000c8        0x0 proc/test_tss.o
+
+.data1
+ *(.data1)
+
+.bss            0x00000000       0x90
+ *(.bss)
+ .bss           0x00000000       0x80 testmain.o
+ .bss           0x00000080       0x10 proc/test_proc.o
+ .bss           0x00000090        0x0 proc/test_timer.o
+ .bss           0x00000090        0x0 proc/test_elf.o
+ .bss           0x00000090        0x0 proc/test_tss.o
+
+.stab
+ *(.stab)
+
+.stabstr
+ *(.stabstr)
+
+.stab.excl
+ *(.stab.excl)
+
+.stab.exclstr
+ *(.stab.exclstr)
+
+.stab.index
+ *(.stab.index)
+
+.stab.indexstr
+ *(.stab.indexstr)
+
+.comment        0x00000000       0xdc
+ *(.comment)
+ .comment       0x00000000       0x2c testmain.o
+ .comment       0x0000002c       0x2c proc/test_proc.o
+ .comment       0x00000058       0x2c proc/test_timer.o
+ .comment       0x00000084       0x2c proc/test_elf.o
+ .comment       0x000000b0       0x2c proc/test_tss.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc testmain.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc testmain.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc testmain.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc testmain.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc testmain.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc testmain.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc testmain.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc testmain.o
+
+.note.GNU-stack
+                0x00000000        0x0
+ .note.GNU-stack
+                0x00000000        0x0 testmain.o
+ .note.GNU-stack
+                0x00000000        0x0 proc/test_proc.o
+ .note.GNU-stack
+                0x00000000        0x0 proc/test_timer.o
+ .note.GNU-stack
+                0x00000000        0x0 proc/test_elf.o
+ .note.GNU-stack
+                0x00000000        0x0 proc/test_tss.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc proc/test_proc.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc proc/test_proc.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc proc/test_proc.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc proc/test_proc.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc proc/test_proc.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc proc/test_proc.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc proc/test_proc.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc proc/test_proc.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc proc/test_proc.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc proc/test_timer.o
+
+.group          0x00000000        0xc
+ .group         0x00000000        0xc proc/test_timer.o
+
+.gnu.build.attributes
+ *(.gnu.build.attributes)
+
+.debug
+ *(.debug)
+
+.line
+ *(.line)
+
+.debug_srcinfo
+ *(.debug_srcinfo)
+
+.debug_sfnames
+ *(.debug_sfnames)
+
+.debug_aranges  0x00000000       0xa0
+ *(.debug_aranges)
+ .debug_aranges
+                0x00000000       0x20 testmain.o
+ .debug_aranges
+                0x00000020       0x20 proc/test_proc.o
+ .debug_aranges
+                0x00000040       0x20 proc/test_timer.o
+ .debug_aranges
+                0x00000060       0x20 proc/test_elf.o
+ .debug_aranges
+                0x00000080       0x20 proc/test_tss.o
+
+.debug_pubnames
+ *(.debug_pubnames)
+
+.debug_info     0x00000000     0x1c36
+ *(.debug_info)
+ .debug_info    0x00000000      0x366 testmain.o
+ .debug_info    0x00000366      0xbb6 proc/test_proc.o
+ .debug_info    0x00000f1c      0x2b2 proc/test_timer.o
+ .debug_info    0x000011ce      0x6cd proc/test_elf.o
+ .debug_info    0x0000189b      0x39b proc/test_tss.o
+
+.debug_abbrev   0x00000000      0x7d7
+ *(.debug_abbrev)
+ .debug_abbrev  0x00000000      0x19f testmain.o
+ .debug_abbrev  0x0000019f      0x265 proc/test_proc.o
+ .debug_abbrev  0x00000404      0x119 proc/test_timer.o
+ .debug_abbrev  0x0000051d      0x197 proc/test_elf.o
+ .debug_abbrev  0x000006b4      0x123 proc/test_tss.o
+
+.debug_line     0x00000000     0x1067
+ *(.debug_line)
+ .debug_line    0x00000000      0x28b testmain.o
+ .debug_line    0x0000028b      0x72f proc/test_proc.o
+ .debug_line    0x000009ba      0x250 proc/test_timer.o
+ .debug_line    0x00000c0a      0x272 proc/test_elf.o
+ .debug_line    0x00000e7c      0x1eb proc/test_tss.o
+
+.debug_frame
+ *(.debug_frame)
+
+.debug_str      0x00000000    0x11fce
+ *(.debug_str)
+ .debug_str     0x00000000     0x397b testmain.o
+ .debug_str     0x0000397b     0x4a9a proc/test_proc.o
+ .debug_str     0x00008415     0x31d6 proc/test_timer.o
+ .debug_str     0x0000b5eb     0x3a88 proc/test_elf.o
+ .debug_str     0x0000f073     0x2f5b proc/test_tss.o
+
+.debug_loc
+ *(.debug_loc)
+
+.debug_macinfo
+ *(.debug_macinfo)
+
+.debug_weaknames
+ *(.debug_weaknames)
+
+.debug_funcnames
+ *(.debug_funcnames)
+
+.debug_typenames
+ *(.debug_typenames)
+
+.debug_varnames
+ *(.debug_varnames)
+
+.debug_pubtypes
+ *(.debug_pubtypes)
+
+.debug_ranges
+ *(.debug_ranges)
+
+.debug_addr
+ *(.debug_addr)
+
+.debug_line_str
+ *(.debug_line_str)
+
+.debug_loclists
+ *(.debug_loclists)
+
+.debug_macro    0x00000000      0x2e8
+ *(.debug_macro)
+ .debug_macro   0x00000000       0x80 testmain.o
+ .debug_macro   0x00000080      0x110 proc/test_proc.o
+ .debug_macro   0x00000190       0x63 proc/test_timer.o
+ .debug_macro   0x000001f3       0x97 proc/test_elf.o
+ .debug_macro   0x0000028a       0x5e proc/test_tss.o
+
+.debug_names
+ *(.debug_names)
+
+.debug_rnglists
+ *(.debug_rnglists)
+
+.debug_str_offsets
+ *(.debug_str_offsets)
+
+.debug_sup
+ *(.debug_sup)
+
+.gnu.attributes
+ *(.gnu.attributes)
+OUTPUT(tests.o elf32-i386)
+
+.debug_macro    0x00000000      0x850
+ .debug_macro   0x00000000      0x850 testmain.o
+
+.debug_macro    0x00000000       0x16
+ .debug_macro   0x00000000       0x16 testmain.o
+
+.debug_macro    0x00000000       0x82
+ .debug_macro   0x00000000       0x82 testmain.o
+
+.debug_macro    0x00000000       0x22
+ .debug_macro   0x00000000       0x22 testmain.o
+
+.debug_macro    0x00000000       0x16
+ .debug_macro   0x00000000       0x16 testmain.o
+
+.debug_macro    0x00000000      0x1e3
+ .debug_macro   0x00000000      0x1e3 testmain.o
+
+.debug_macro    0x00000000       0x22
+ .debug_macro   0x00000000       0x22 testmain.o
+
+.debug_macro    0x00000000       0x34
+ .debug_macro   0x00000000       0x34 testmain.o
+
+.debug_macro    0x00000000       0x52
+ .debug_macro   0x00000000       0x52 proc/test_proc.o
+
+.debug_macro    0x00000000       0x76
+ .debug_macro   0x00000000       0x76 proc/test_proc.o
+
+.debug_macro    0x00000000       0x8e
+ .debug_macro   0x00000000       0x8e proc/test_proc.o
+
+.debug_macro    0x00000000       0x3a
+ .debug_macro   0x00000000       0x3a proc/test_proc.o
+
+.debug_macro    0x00000000       0xe8
+ .debug_macro   0x00000000       0xe8 proc/test_proc.o
+
+.debug_macro    0x00000000      0x1e9
+ .debug_macro   0x00000000      0x1e9 proc/test_proc.o
+
+.debug_macro    0x00000000       0x2e
+ .debug_macro   0x00000000       0x2e proc/test_proc.o
+
+.debug_macro    0x00000000       0x10
+ .debug_macro   0x00000000       0x10 proc/test_proc.o
+
+.debug_macro    0x00000000       0x50
+ .debug_macro   0x00000000       0x50 proc/test_proc.o
+
+.debug_macro    0x00000000       0x8e
+ .debug_macro   0x00000000       0x8e proc/test_timer.o
+
+.debug_macro    0x00000000       0x2e
+ .debug_macro   0x00000000       0x2e proc/test_timer.o
